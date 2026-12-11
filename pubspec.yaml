@@ -1,0 +1,24 @@
+name: water_reminder
+description: Offline water reminder and daily water goal calculator (English and Tamil).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # Pinned: this exact version's API is what lib/reminders.dart is written for.
+  flutter_local_notifications: 19.5.0
+  timezone: ^0.10.0
+  shared_preferences: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
